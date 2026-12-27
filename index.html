@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WIT: A newbie copywriter&#39;s survival kit</title>
+<meta name="description" content="Everything nobody told you on your first day as a copywriter: 28 techniques with real ads, a chapter for every channel, and a brief machine to practise on.">
+<link rel="canonical" href="https://dekokafayat.github.io/wit/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238cc4ff'/%3E%3Cpath d='M8 17l8 31 9-22 9 22 8-31' fill='none' stroke='%23071a38' stroke-width='8'/%3E%3Cpath d='M51 13h6v38h-6z' fill='%23ff6b2c'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dekokafayat.github.io/wit/">
+<meta property="og:title" content="WIT: A newbie copywriter's survival kit">
+<meta property="og:description" content="Everything nobody told you on your first day as a copywriter: 28 techniques with real ads, a chapter for every channel, and a brief machine to practise on.">
+<meta property="og:image" content="https://dekokafayat.github.io/wit/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap">
+<style>
+/* VOICE everyday learning, warm and a little cheeky, like a good CD talking to a junior
+   IDEA a well-set handbook: one chapter on screen at a time, one job per screen
+   COLOUR sky #8cc4ff fields, blue-black #071a38 ink, white paper; tangerine #ff6b2c only on the cursor and the lever
+   TYPE Archivo condensed display + Inter text; Permanent Marker on the billboard only
+   LAYOUT space and hairlines do the separating, not boxes and pills */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#061530);--ink:light-dark(#071a38,#eef5ff);--soft:light-dark(#4a5c7a,#a9c0de);--line:light-dark(#d5e2f2,#21406e);--field:light-dark(#8cc4ff,#0b2a5b);--fsoft:light-dark(#17335f,#c3dcfa);--acc:light-dark(#1b5fb0,#8cc4ff);--sky:#8cc4ff;--navy:#071a38;--tang:#ff6b2c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,20px)}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+h1,h2{font-stretch:80%;font-weight:900;letter-spacing:-.01em}
+h3{font-size:22px;font-weight:700;line-height:1.2}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:1.5px;text-underline-offset:4px}
+ul,ol{margin:0;padding:0;list-style:none}
+button,select,input{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+:focus-visible{outline:3px solid var(--tang);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.txt{border:0;background:none;padding:0;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.note{font-size:14px;color:var(--soft)}
+
+/* top bar */
+.nav{position:sticky;top:0;z-index:5;background:var(--field)}
+.nav.page{background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.nav .name{font:900 28px/1 Archivo,sans-serif;font-stretch:80%;text-decoration:none;padding:8px 0}
+.nav button{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;min-height:48px;font-weight:600}
+.nav button::after{content:"";width:22px;height:8px;border:solid;border-width:2px 0}
+#links{position:absolute;inset:100% 0 auto;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 30px 40px -30px rgba(7,26,56,.5);max-height:calc(100dvh - 68px);overflow:auto;padding-block:20px 32px}
+#links .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+#links a{font:700 21px/1.2 Archivo,sans-serif;font-stretch:88%;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+#links a:hover,#links a[aria-current]{color:var(--acc)}
+
+/* home */
+.hero{background:var(--field)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(40px,6vw,96px);align-items:center;min-height:min(calc(100svh - 68px),780px);padding-block:32px 72px}
+.hero h1{font-size:clamp(130px,17.5vw,248px);line-height:.8;margin-left:-.03em;white-space:nowrap}
+.cur{display:inline-block;width:.06em;height:.72em;background:var(--tang);margin-left:.07em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.full{font:900 clamp(30px,3.2vw,44px)/1.05 Archivo,sans-serif;font-stretch:80%;margin-top:30px}
+.tagl{font-size:clamp(19px,1.7vw,23px);margin-top:8px}
+.hero .lede{color:var(--fsoft);margin-top:22px;max-width:38ch;text-wrap:balance}
+.board{background:#fff;color:#071a38;border-radius:6px;min-height:clamp(270px,29vw,390px);padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.board .line{font-family:"Permanent Marker",cursive;font-size:clamp(27px,3.1vw,46px);line-height:1.18;margin-block:auto;transition:opacity .2s}
+.board .line.out{opacity:0}
+.board .why{font-size:15px;color:#4a5c7a}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 24px;margin-top:22px}
+.pick label{font-size:14px;color:var(--fsoft)}
+select{appearance:none;width:100%;min-height:46px;border:0;border-bottom:2px solid currentColor;border-radius:0;padding:0 26px 0 0;font-weight:700;color:var(--ink);text-overflow:ellipsis;background:linear-gradient(45deg,transparent 50%,currentColor 50%) calc(100% - 9px) 55%/7px 7px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) calc(100% - 2px) 55%/7px 7px no-repeat}
+select option{background:var(--bg);color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:24px}
+.straight{margin-top:18px;font-size:15px;color:var(--fsoft)}
+.toc{padding-block:clamp(56px,8vw,112px)}
+h2{font-size:clamp(34px,4.6vw,56px)}
+.toc ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,80px);margin-top:36px}
+.toc a{display:block;padding:22px 0 24px;border-top:1px solid var(--line);text-decoration:none;height:100%}
+.toc b{display:block;font:700 27px/1.15 Archivo,sans-serif;font-stretch:88%}
+.toc span{color:var(--soft);font-size:16px}
+.toc a:hover b{color:var(--acc)}
+.connect{background:var(--navy);color:#fff;padding-block:clamp(56px,7vw,96px)}
+.connect .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px 48px}
+.connect p{color:#c3dcfa;margin-top:14px;max-width:52ch}
+.connect .btn{background:var(--sky);color:var(--navy)}
+
+/* a chapter */
+.head{background:var(--field);padding-block:clamp(48px,7vw,96px) clamp(44px,6vw,80px)}
+.head h2{font-size:clamp(40px,6.2vw,76px);line-height:1;max-width:17ch}
+.head .lede{color:var(--fsoft);font-size:19px;margin-top:22px}
+.body{padding-block:clamp(44px,6vw,80px)}
+.body>h3,.sub{font:900 30px/1.1 Archivo,sans-serif;font-stretch:80%;margin:clamp(48px,6vw,76px) 0 20px!important}
+.body>h3:first-child,.sub:first-child{margin-top:0!important}
+.next{border-top:1px solid var(--line)}
+.next a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:32px;text-decoration:none;font:900 clamp(26px,3.4vw,40px)/1.1 Archivo,sans-serif;font-stretch:80%}
+.next small{display:block;font:500 15px/1.6 Inter,sans-serif;color:var(--soft)}
+.next a:hover{color:var(--acc)}
+.g3,.cols,.emos,.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(28px,4vw,56px)}
+.g2,.arms,.chpanel,.mailgrid,.b2bgrid,.books,.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(36px,6vw,80px);align-items:start}
+.g3 p,.arm>p,.role span,.em p,.intro,.box>p,.recipe p,.site p,.book i,.book p,.fw .src,.gloss span,.person span{color:var(--soft)}
+.g3 h3,.em h3,.fw h3,.box h3,.recipe h3{margin-bottom:8px}
+.role,.rules li,.sos li,.ex li,.person,.gloss div,.fw li{border-top:1px solid var(--line);padding:14px 0;font-size:16px;line-height:1.5}
+.arm>p{margin:4px 0 18px}
+.role b,.rules b,.person b,.gloss b{display:block;font-weight:600}
+.flow{columns:3;column-gap:56px;counter-reset:f}
+.flow li{counter-increment:f;break-inside:avoid;display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-weight:600}
+.flow li::before{content:counter(f);width:1.4em;color:var(--acc)}
+.em a{display:block;font-weight:600;font-size:16px;margin-top:8px}
+
+/* techniques */
+.find{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px 40px}
+.find label{font-size:14px;color:var(--soft)}
+.find input{width:100%;min-height:46px;border:0;border-bottom:2px solid;border-radius:0;background:none;padding:0;font-weight:600}
+input::placeholder{color:var(--soft);opacity:1;font-weight:400}
+#techCount{margin-top:14px}
+.tech{border-top:1px solid var(--line);scroll-margin-top:84px}
+.tech:last-child{border-bottom:1px solid var(--line)}
+.tech summary{list-style:none;display:flex;align-items:center;gap:20px;min-height:64px;padding:10px 0;font:700 21px/1.25 Archivo,sans-serif}
+summary::-webkit-details-marker{display:none}
+.tech summary::after{content:"+";margin-left:auto;font:400 28px/1 Inter,sans-serif;color:var(--acc)}
+.tech[open] summary::after{content:"\2212"}
+.tech summary:hover{color:var(--acc)}
+.tech .in2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px clamp(36px,6vw,80px);padding:8px 0 44px}
+.try{margin-top:20px;font-weight:600}
+.try b{display:block;color:var(--acc);font-size:15px}
+.src{font-size:14px;color:var(--soft);margin-top:20px}
+.ex li:first-child{border-top:0;padding-top:0}
+.ex li{color:var(--soft);font-size:15px}
+.ex strong{color:var(--ink);font-size:16px;font-weight:600}
+.ch-tag{float:right;margin-left:12px;font-size:13px}
+.see{font-weight:600;color:var(--ink);white-space:nowrap}
+
+/* channels, email, b2b, toolkit */
+.tabs,.levels{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
+.tabs{border-bottom:1px solid var(--line);margin-bottom:44px}
+.tabs button,.levels button{flex:none;border:0;border-bottom:3px solid transparent;background:none;padding:0;min-height:48px;font-weight:600;color:var(--soft)}
+.tabs [aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.intro{margin-bottom:24px}
+.rules li,.sos li{color:var(--soft)}
+.rules b{color:var(--ink)}
+.chex h3{margin-bottom:18px}
+.callout{margin-top:28px;font-weight:600}
+.box,.recipe{margin-bottom:44px}
+.sos{margin-top:18px}.sos li{display:grid;grid-template-columns:5em minmax(0,1fr)}.sos span{font-weight:600;color:var(--ink)}
+.inbox .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--line);padding:14px 0}
+.inbox b{font-weight:600}.inbox em{font-style:normal;font-size:14px;color:var(--soft);text-align:right}
+.recipe ol{margin:14px 0;display:grid;gap:4px}
+.stat{display:block;font-weight:700;color:var(--acc);margin-top:8px}
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-bottom:clamp(48px,6vw,76px)}
+.step{font-size:16px;color:var(--soft)}.step b{display:block;color:var(--ink);font:700 20px/1.3 Archivo,sans-serif;margin-bottom:6px}
+.fw .src{margin:0 0 14px}.fw li{padding:9px 0}
+.gloss,.books{row-gap:0}.sites{row-gap:0}
+.site,.book{border-top:1px solid var(--line);padding:18px 0 22px;height:100%}
+.site a,.book b{font:700 19px/1.3 Archivo,sans-serif}.book b{display:block}
+.site p,.book p{font-size:16px;margin-top:4px}.book i{font-style:normal;font-size:14px}
+
+/* brief machine */
+.machine{background:light-dark(#071a38,#0b2a5b);color:#fff;border-radius:10px;padding:clamp(22px,4vw,52px)}
+.levels button{color:#a9c0de}.levels [aria-pressed=true]{color:#fff;border-color:var(--sky)}
+.reels{margin:24px 0 30px}
+.reel{display:grid;grid-template-columns:8em minmax(0,1fr) auto;gap:4px 20px;align-items:center;min-height:74px;padding:10px 0;border-bottom:1px solid #26426f}
+.reel .lab{color:#a9c0de;font-size:15px}
+.reel .win{font:700 clamp(20px,2.3vw,27px)/1.2 Archivo,sans-serif;font-stretch:88%}
+.reel.spin .win{opacity:.45}.reel.off{opacity:.45}
+.reel .lock{border:0;background:none;padding:0;min-height:44px;min-width:58px;text-align:right;color:#a9c0de;font-size:15px;font-weight:600}
+.reel .lock[aria-pressed=true]{color:var(--sky)}
+.own{display:grid;gap:2px;max-width:520px}.own label{color:#a9c0de;font-size:15px}
+.own input{min-height:46px;border:0;border-bottom:2px solid #8cc4ff;border-radius:0;background:none;padding:0;color:#fff}
+.own input::placeholder{color:#8fa8cb}
+.lever{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:32px}
+.spinbtn{background:var(--tang);color:var(--navy);min-height:60px;padding:0 38px;font-size:19px}
+.msg{font-size:15px;min-height:1.6em;margin-top:10px}
+.after{margin-top:clamp(48px,6vw,76px)}
+.clock{font:900 64px/1 Archivo,sans-serif;font-stretch:80%;font-variant-numeric:tabular-nums;margin:14px 0 10px}
+.row2{display:flex;flex-wrap:wrap;gap:4px 22px}
+.row2 button{border:0;background:none;padding:0;min-height:44px;font-weight:600;color:var(--soft)}
+.row2 .on,#tGo,#lPlus{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.drill{display:grid;gap:12px;margin-top:14px;font-size:16px;color:var(--soft)}.drill b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:44px;padding-block:28px 56px}.hero h1{font-size:clamp(130px,34vw,250px)}.g3,.cols,.emos,.sites,.proc,#links .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{columns:2}}
+@media(max-width:680px){.g3,.g2,.arms,.chpanel,.mailgrid,.b2bgrid,.books,.gloss,.cols,.emos,.sites,.proc,.toc ol,.find,.tech .in2{grid-template-columns:minmax(0,1fr)}.gloss,.books,.sites,.find,.toc ol{row-gap:0}.find select{margin-bottom:0}.find label+*{margin-bottom:14px}.flow{columns:1}.g3,.cols,.emos,.proc{gap:32px}#links .wrap{gap:0 24px}#links a{font-size:18px}.reel{grid-template-columns:minmax(0,1fr) auto}.reel .lab{grid-column:1/-1}.head .lede{font-size:18px}.toc b{font-size:24px}.acts .btn{flex:1 1 100%}.lever .btn{flex:1 1 100%}.pick{grid-template-columns:minmax(0,1fr)}.pick label:nth-of-type(2){margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#techCards>h3:first-child{margin-top:44px!important}
+.inbox em{flex:none}.inbox b{flex:1}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(36px,6vw,80px)}
+@media(max-width:680px){.people{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Contents"><div class="wrap in">
+<a class="name" href="#top" aria-label="WIT, home">WIT</a>
+<button id="menuBtn" type="button" aria-expanded="false" aria-controls="links">Contents</button>
+</div><div id="links" hidden><div class="wrap"><a href="#start">Start here</a><a href="#jobs">Who does what</a><a href="#techniques">Techniques</a><a href="#emotions">Emotions</a><a href="#channels">Channels</a><a href="#email">Email</a><a href="#b2b">B2B</a><a href="#toolkit">Toolkit</a><a href="#practice">Practice</a><a href="#reading">Where to look</a><a href="#connect">Connect</a></div></div></nav>
+
+<div id="home">
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1 aria-label="WIT">WIT<span class="cur" aria-hidden="true"></span></h1>
+<p class="full">Writers In Training</p>
+<p class="tagl">A newbie copywriter's survival kit</p>
+<p class="lede">Everything nobody told you on your first day as a copywriter.</p>
+</div>
+<div>
+<div class="board" aria-live="polite"><p class="line" id="bLine">Built for rain that takes it personally.</p><p class="why" id="bWhy">Push a true benefit so far it can't be literal.</p></div>
+<div class="pick"><div><label for="hBrief">The brief</label><select id="hBrief"></select></div><div><label for="hTech">The technique</label><select id="hTech"></select></div></div>
+<p class="straight">Said straight: <span id="bStraight"></span></p>
+<div class="acts"><button class="btn" id="hNext">Next line</button><button class="txt" id="hLearn">Learn this technique</button></div>
+</div>
+</div></header>
+<section class="toc" id="contents"><div class="wrap"><h2>What's inside</h2><ol><li><a href="#start"><b>Start here</b><span>Ideas first, words second.</span></a></li><li><a href="#jobs"><b>Who does what</b><span>The creative side, the media side and how a brief travels.</span></a></li><li><a href="#techniques"><b>Techniques</b><span>28 tools the best ads keep reaching for.</span></a></li><li><a href="#emotions"><b>Emotions</b><span>Six feelings that open a conversation.</span></a></li><li><a href="#channels"><b>Channels</b><span>Print, radio, social, experiential and film.</span></a></li><li><a href="#email"><b>Email</b><span>The channel you actually own.</span></a></li><li><a href="#b2b"><b>B2B</b><span>Please find attached, a personality.</span></a></li><li><a href="#toolkit"><b>Toolkit</b><span>A process, six frameworks and the jargon.</span></a></li><li><a href="#practice"><b>Practice</b><span>Pull the lever, get a brief, start writing.</span></a></li><li><a href="#reading"><b>Where to look</b><span>Ad archives, industry pages and books.</span></a></li></ol></div></section>
+<section class="connect" id="connect"><div class="wrap">
+<div><h2>Come and say hello</h2><p>I'm Kafayat, the copywriter behind WIT. If you're new to this too, or the kit helped you write something you're proud of, connect with me on LinkedIn.</p></div>
+<a class="btn" href="https://www.linkedin.com/in/kafayat-adedeko-85759b1a2" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+</div></section>
+</div>
+<main>
+<section id="start" hidden><header class="head"><div class="wrap"><h2>Start here: ideas first, words second</h2><p class="lede">A copywriter isn't the person who "makes it sound nice". You and an art director get handed a problem and come back with an idea people notice, remember and act on. The words are how the idea gets out.</p></div></header><div class="wrap body">
+<div class="g3">
+<div><h3>Think before you write</h3><p>Dan Nelken's first rule: think first, write second. Know the one thing you're saying, and who you're saying it to, before you touch a headline.</p></div>
+<div><h3>Say it straight, then great</h3><p>Luke Sullivan's advice in <i>Hey Whipple</i>. Write the plain version first so you know what the clever version has to carry. That's what the billboard on the home page does.</p></div>
+<div><h3>Volume beats genius</h3><p>Good lines come out of long lists. Write 50, keep 5, show 2. Bad ideas are fertiliser for good ones.</p></div>
+</div>
+</div><div class="next"><a class="wrap" href="#jobs"><span><small>Next chapter</small>Who does what</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="jobs" hidden><header class="head"><div class="wrap"><h2>Who does what: the creative side and the media side</h2><p class="lede">The creative side decides <b>what</b> gets said and how it looks. The media side decides <b>where, when and to whom</b> it runs, and for how much. You'll work with both every week.</p></div></header><div class="wrap body">
+<div class="arms">
+<div class="arm"><h3>Creative, and the people around it</h3><p>Makes the work: ideas, words, visuals, film, sound.</p><div id="creativeRoles"></div></div>
+<div class="arm"><h3>Media</h3><p>Buys the attention: picks channels, negotiates space, reads the results.</p><div id="mediaRoles"></div></div>
+</div>
+<h3>How a brief usually travels</h3>
+<ol class="flow" id="flow"></ol>
+</div><div class="next"><a class="wrap" href="#techniques"><span><small>Next chapter</small>Techniques</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="techniques" hidden><header class="head"><div class="wrap"><h2>The techniques: tools the best ads keep reaching for</h2><p class="lede">Taken from Dan Nelken, Luke Sullivan, Joseph Sugarman, the Heath brothers and Shlomo Genchin, plus the classic wordcraft every writer should know. Each one has a "try this" and at least five real ads across channels. Open a technique, then tap <b>See it</b> to look one up.</p></div></header><div class="wrap body">
+<div class="find"><div><label for="techSearch">Search techniques and ads</label><input id="techSearch" type="search" placeholder="Try rhyme, KitKat or Sullivan" autocomplete="off"></div><div><label for="chanSel">Show ads from</label><select id="chanSel"></select></div></div>
+<p class="note" id="techCount" aria-live="polite"></p>
+<div id="techCards"></div>
+</div><div class="next"><a class="wrap" href="#emotions"><span><small>Next chapter</small>Emotions</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="emotions" hidden><header class="head"><div class="wrap"><h2>Your line is a pick-up line</h2><p class="lede">Write every line as if you're opening a conversation with an attractive stranger. The quickest way in is through one of the six basic emotions. Tony Hertz says the same about radio: find a feeling first, because people decide with feeling and justify with facts.</p></div></header><div class="wrap body">
+<div class="emos" id="emoGrid"></div>
+</div><div class="next"><a class="wrap" href="#channels"><span><small>Next chapter</small>Channels</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="channels" hidden><header class="head"><div class="wrap"><h2>Channels: same idea, different rules</h2><p class="lede">A good idea should travel. But a billboard, a radio spot and a TikTok each have their own physics. Learn the rules, then break them on purpose.</p></div></header><div class="wrap body">
+<div class="tabs" role="tablist" aria-label="Channels" id="chTabs"></div>
+<div id="chPanel" role="tabpanel"></div>
+</div><div class="next"><a class="wrap" href="#email"><span><small>Next chapter</small>Email</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="email" hidden><header class="head"><div class="wrap"><h2>Email: the channel you actually own</h2><p class="lede">Social platforms can change the rules overnight. An email list belongs to the brand. The job is to be a welcome guest in someone's inbox, not a pest. Story is how you get invited back.</p></div></header><div class="wrap body">
+<div class="mailgrid">
+<div>
+<div class="box"><h3>Russell Brunson's Soap Opera Sequence</h3><p>From <i>DotCom Secrets</i>. Brunson learned the idea from Andre Chaperon. When someone joins a list, send a short run of emails that work like soap opera episodes: each one ends on a hook that makes them open the next. It's told by an "attractive character", the friendly face of the brand.</p>
+<ul class="sos" id="sos"></ul></div>
+<div class="box"><h3>Then: Seinfeld emails</h3><p>Once the sequence ends, subscribers move to a regular broadcast list. These emails are entertaining "show about nothing" stories from everyday life, each one tied back to the offer. Brunson credits Ben Settle, who writes one every day.</p></div>
+<div class="box"><h3>Hook, story, offer</h3><p>Brunson's core structure for nearly everything: grab attention, tell a story that makes the point, then make the offer. It works for an email, an ad or a sales page.</p></div>
+</div>
+<div>
+<h3 class="sub">Subject lines that get opened</h3>
+<div class="inbox" id="inbox"></div>
+<p class="note" style="margin-top:12px">Sample subject lines written for this kit.</p>
+<h3 class="sub">Six email rules</h3>
+<ol class="rules" id="mailRules"></ol>
+</div>
+</div>
+<h3 class="sub">Email writers to learn from</h3>
+<div class="people" id="mailPeople"></div>
+</div><div class="next"><a class="wrap" href="#b2b"><span><small>Next chapter</small>B2B</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="b2b" hidden><header class="head"><div class="wrap"><h2>B2B: please find attached, a personality</h2><p class="lede">Shlomo Genchin, founder of Unbore, makes fun ads for dull software. His point: the person buying payroll software is still a person who scrolls, laughs and remembers. Every ad starts with research. Find the exact words customers use for their pain, often on Reddit, then apply a recipe.</p></div></header><div class="wrap body">
+<div class="b2bgrid">
+<div>
+<div class="recipe"><h3>1. Show the world without your product</h3><p>Take the boring claim every competitor makes and keep adding "and because of that…" until it turns absurd.</p><ol><li>"Your payroll software is outdated."</li><li>…and because of that, payday is chaos.</li><li>…and because of that, you're fixing errors on holiday.</li><li>The ad: someone waist-deep in the ocean, fixing payroll.</li></ol><span class="stat">32% better than his average ad</span></div>
+<div class="recipe"><h3>2. Visual analogy</h3><p>Swap an abstract software idea for a picture people already carry in their heads. HR managers called endless approvals "email ping pong", so the HiBob ad literally became ping pong, told as problem, agitation, solution.</p><span class="stat">53% lower cost per view</span></div>
+<div class="recipe"><h3>3. Personify it and give it an enemy</h3><p>Pick a category people resent (legacy HR software, not a named rival) and cast both as characters. He borrowed Apple's "I'm a Mac, I'm a PC" format and staged it as a soap-opera breakup.</p><span class="stat">Leads 80% cheaper</span></div>
+</div>
+<div>
+<h3 class="sub">What changes when you write B2B</h3>
+<ol class="rules" id="b2bRules"></ol>
+<h3 class="sub">Study these</h3>
+<ul class="ex" id="b2bEx"></ul>
+</div>
+</div>
+</div><div class="next"><a class="wrap" href="#toolkit"><span><small>Next chapter</small>Toolkit</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="toolkit" hidden><header class="head"><div class="wrap"><h2>Toolkit: a process, six frameworks and the jargon</h2></div></header><div class="wrap body">
+<h3>A process for when the page is blank</h3>
+<div class="proc" id="proc"></div>
+<div class="cols" id="frameworks"></div>
+<h3>Words you'll hear in your first month</h3>
+<div class="gloss" id="gloss"></div>
+</div><div class="next"><a class="wrap" href="#practice"><span><small>Next chapter</small>Practice</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="practice" hidden><header class="head"><div class="wrap"><h2>Practice: the Brief Machine</h2><p class="lede">Pull the lever for a product, audience, channel, technique and twist. Lock any reel you like and spin the rest. Type your own brand or industry if you have one in mind. Then start the clock and write.</p></div></header><div class="wrap body">
+<div class="machine">
+<div class="levels" id="levels"></div>
+<div class="reels" id="reels"></div>
+<div class="own"><label for="ownBrand">Your own brand or industry</label><input id="ownBrand" placeholder="e.g. a Lagos bakery, fintech, Indomie" autocomplete="off"></div>
+<div class="lever"><button class="btn spinbtn" id="spin">Pull the lever</button><button class="txt" id="copyBrief">Copy brief</button><button class="txt" id="mLearn">Explain the technique</button></div>
+<div class="msg" id="mMsg" aria-live="polite"></div>
+</div>
+<div class="after g3">
+<div><h3>Clock</h3><div class="clock" id="clock">20:00</div><div class="row2"><button id="t10">10 min</button><button id="t20" class="on">20 min</button><button id="tGo">Start</button><button id="tReset">Reset</button></div><div class="msg" id="tMsg" aria-live="polite"></div></div>
+<div><h3>Lines written</h3><div class="clock" id="lines">0</div><div class="row2"><button id="lPlus">+1 line</button><button id="lMinus">−1</button><button id="lZero">Reset</button></div><div class="msg" id="lMsg"></div></div>
+<div><h3>Daily drills</h3><ol class="drill"><li><b>Benefit of a benefit:</b> list ten benefits of one benefit (Nelken).</li><li><b>Relatable truths:</b> ten things everyone knows but nobody says about the category.</li><li><b>Rewrite an ad</b> you hated this week, using three techniques.</li><li><b>Five, three, one:</b> cut your best line to five words, then three, then one.</li></ol></div>
+</div>
+</div><div class="next"><a class="wrap" href="#reading"><span><small>Next chapter</small>Where to look</span><span aria-hidden="true">→</span></a></div></section>
+
+<section id="reading" hidden><header class="head"><div class="wrap"><h2>Where to look for great work, and what to read</h2><p class="lede">Spend ten minutes a day in an ad archive. You'll start spotting the techniques everywhere.</p></div></header><div class="wrap body">
+<h3 class="sub">Ad archives and award sites</h3>
+<div class="sites" id="sites"></div>
+<h3 class="sub">Nigerian and African industry to follow</h3>
+<p style="margin-bottom:24px;color:var(--soft)">Follow these sites and their Instagram and LinkedIn pages for local campaigns, agency news and award winners.</p>
+<div class="sites" id="ngSites"></div>
+<h3 class="sub">The books behind this kit</h3>
+<div class="books" id="books"></div>
+</div><div class="next"><a class="wrap" href="#top"><span><small>That’s everything</small>Back to the start</span><span aria-hidden="true">→</span></a></div></section>
+
+</main>
+
+<footer><div class="wrap"><span>WIT, Writers In Training · A newbie copywriter's survival kit. The six billboard brands and their lines are made up for WIT.</span><a href="https://www.linkedin.com/in/kafayat-adedeko-85759b1a2" target="_blank" rel="noopener">Connect with Kafayat on LinkedIn</a></div></footer>
+
+<script>
+{
+const img=q=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(q);
+const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+const web=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const press=(box,btn)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===btn));
+
+/* HERO: six briefs */
+const H=[
+{b:'Shade & Co. umbrella',brief:'a strong umbrella, Lagos',s:'Our umbrella doesn’t flip inside out in strong wind.',l:[
+['Exaggerate the benefit','Built for rain that takes it personally.','Push a true benefit so far it can’t be literal.'],
+['Specificity','Tested at 87 km/h. Faster than anyone has ever moved on Third Mainland Bridge at 6pm.','A precise number plus a local truth beats "very strong".'],
+['List and twist','Wind-proof. Rust-proof. Aunty-who-borrows-and-never-returns-proof.','Two expected items set the rhythm. The third breaks it.'],
+['Personification','Your umbrella has commitment issues. Ours proposed.','Give the product, or its rival, a personality.'],
+['180-degree thinking','Pray for rain.','Everyone sells staying dry. Make rain the good news.'],
+['Antithesis','Weak wind breaks cheap umbrellas. Strong wind just annoys ours.','Two opposite halves, balanced, with the brand winning.'],
+['Alliteration','Wild wind. Wicked weather. Wonderfully dry.','Repeated sounds make a line feel finished and easy to say.'],
+['Embrace your dirt','It’s not pretty. Neither is walking into a meeting soaked.','Admit the flaw first, then flip it into the reason to buy.'],
+['Not what, but where','You’re welcome.','Printed on a bus-stop shelter roof. The placement writes half of it.']]},
+{b:'Kekere Rides',brief:'a ride-hailing app',s:'Our drivers arrive when the app says they will.',l:[
+['Relatable truth','Our drivers don’t say "I’m coming." They come.','Every Lagosian knows what "I’m coming" really means.'],
+['Rhetorical question','When last did "2 minutes away" actually mean two minutes?','Ask a question everyone already knows the answer to.'],
+['Antithesis','Other apps say "arriving". Ours say "arrived".','One word swapped shows the whole difference.'],
+['Exaggerate the benefit','So punctual, your boss will think you’ve been replaced.','Blow the benefit up into a funny consequence.'],
+['Parallelism','You set the pickup. We keep the promise.','Matching sentence shapes make the line feel solid.'],
+['Repetition','On time. On time. On time. Boring? Brilliant.','Repeat until it’s funny, then land the twist.'],
+['Alliteration','Prompt pickups. Polite drivers. Peaceful mornings.','A run of P sounds keeps it quick.'],
+['Embrace your dirt','Our drivers are boring. They just show up.','The "flaw" turns out to be the point.']]},
+{b:'Bottom Pot Seasoning',brief:'a seasoning for smoky party jollof',s:'It gives your home-made jollof that smoky party taste.',l:[
+['Relatable truth','For people who go to weddings for the jollof, not the couple.','A truth so common it makes people laugh at themselves.'],
+['180-degree thinking','Burnt it? Perfect.','Party jollof’s smoky, burnt bottom is the best part. Lean in.'],
+['Sack the competition','Ghana makes better jollof. Said nobody who tasted this.','A rival that can’t really be hurt: the jollof wars.'],
+['Exaggerate the benefit','Warning: your neighbours will suddenly remember your birthday.','The smell does the talking, comically.'],
+['Twist a phrase','Home is where the party jollof is.','Bend a saying everyone already knows.'],
+['Specificity','The taste of the bottom of a 50-litre party pot. In one cube.','A vivid, exact picture beats "authentic taste".'],
+['Personification','Your rice called. It wants to go to a party.','Give the food a personality and a wish.'],
+['Antithesis','Small cube. Big owambe energy.','Small and big, side by side.']]},
+{b:'Kolo',brief:'a savings app that locks your money',s:'Our app saves money for you automatically and makes it hard to withdraw.',l:[
+['Relatable truth','Your salary and your account have never spent more than three days together.','Painfully true, so people share it.'],
+['Refreshingly honest','We make it annoyingly hard to withdraw. You’re welcome.','Say the "bad" thing straight and let people trust you.'],
+['Double meaning','Breaking news: you didn’t break your kolo.','"Break" means two things. Both land.'],
+['Exaggerate the benefit','So disciplined, it once ignored a Black Friday sale.','The app becomes a funny hero.'],
+['Rule of three','Save small. Save often. Save yourself from yourself.','Three beats, with the twist on the last.'],
+['Specificity','₦1,200 a day becomes a new laptop by December.','A real number makes saving feel doable.'],
+['Rhetorical question','Where did your money go? Nowhere. Finally.','Flip a question people ask every month.'],
+['Personification','Your piggy bank now has a lock. And an attitude.','The app gets a character.']]},
+{b:'Quiet Corner',brief:'a dating app for introverts',s:'A dating app for people who hate loud first dates.',l:[
+['Relatable truth','For people who rehearse a phone call before making it.','Introverts will feel seen in one line.'],
+['180-degree thinking','Find someone to say nothing with.','Dating apps sell conversation. Sell comfortable silence.'],
+['Leave a piece missing','Match with people who also cancel ______.','The reader fills in "plans" and smiles.'],
+['Antithesis','Loud parties out. Long texts in.','Opposites define the audience instantly.'],
+['Double meaning','Love at first sight. Conversation at fifth.','A known phrase, bent to fit introverts.'],
+['Personification','Our app also needs a minute before it replies.','The brand behaves like its users.'],
+['Embrace your dirt','Fewer matches. Fewer people. That’s the point.','The "weakness" is exactly what they want.'],
+['Rule of three','No small talk. No crowds. No "just come out for one drink".','Three nos, the last one painfully specific.']]},
+{b:'Payday',brief:'payroll software for businesses (B2B)',s:'Our software pays your staff accurately and on time.',l:[
+['World without your product','Without Payday: you, at your cousin’s wedding, fixing salary errors on your phone.','Shlomo Genchin’s recipe: show the absurd life without it.'],
+['Visual analogy','Spreadsheet payroll is Jenga. Every month, one more block.','Turn an abstract pain into a picture people know.'],
+['Personification','Your old payroll system is that colleague who replies "noted" and does nothing.','Cast the old way as a character people resent.'],
+['Specificity','Payroll for 214 staff in 9 minutes. Coffee still hot.','Exact numbers make a software claim believable.'],
+['Antithesis','Your staff get paid. You get your weekends back.','Two wins, perfectly balanced.'],
+['Refreshingly honest','It’s boring software. Boring is exactly what you want from payroll.','Own the dullness and make it a virtue.'],
+['Parallelism','Paid on time. Taxed right. Filed fast.','Same shape three times sounds dependable.'],
+['Rhetorical question','What if month-end was just… the end of the month?','Hint at the relief without listing features.']]}
+];
+let hb=0,hl=0;
+const opts=(el,a)=>el.innerHTML=a.map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join('');
+opts($('hBrief'),H.map(h=>h.b+(h.b.includes('umbrella')?'':', '+h.brief)));
+function showHero(fade){
+  const h=H[hb],l=h.l[hl],el=$('bLine');
+  const put=()=>{el.textContent=l[1];$('bWhy').textContent=l[2];$('bStraight').textContent=h.s;el.classList.remove('out');};
+  $('hTech').value=hl;
+  if(fade){el.classList.add('out');setTimeout(put,170);}else put();
+}
+const drawLines=()=>opts($('hTech'),H[hb].l.map(l=>l[0]));
+$('hBrief').addEventListener('change',e=>{hb=+e.target.value;hl=0;drawLines();showHero(true);});
+$('hTech').addEventListener('change',e=>{hl=+e.target.value;showHero(true);});
+$('hNext').addEventListener('click',()=>{hl=(hl+1)%H[hb].l.length;showHero(true);});
+
+/* JOBS */
+const creative=[['Executive / Chief Creative Director','Owns the creative standard of the whole agency. Final say on what goes to the client.'],['Creative Director (CD)','Runs a team or a set of brands. Gives direction, kills weak ideas, sells strong ones.'],['Associate CD (ACD)','Senior writer or art director who leads day to day. Often your first real mentor.'],['Copywriter','Ideas first, then the words: headlines, scripts, captions, manifestos, radio, emails.'],['Art Director','Your creative partner. Ideas first, then the look: visuals, layout, type, the shoot.'],['Designer / DTP / Studio','Builds finished artwork and adapts it to every size and format.'],['Strategist / Planner','Takes the first step in cracking the brief. Researches the brand, the competitors and the people, then arrives at the strategic landing you create from.'],['Account / Client Service','Manages the client, timelines and budget. Brings the brief in and the feedback back.'],['Producer','Makes film, radio, photography and digital happen. Books directors, studios and voices.'],['Creative Technologist','Works out what technology can make the idea do: AR, AI, interactive builds.']];
+const media=[['Media Strategist','Sets the overall approach: which channels, what mix, what the money should achieve.'],['Media Planner','Picks the specific stations, sites, platforms and times to reach the audience.'],['Media Buyer','Negotiates and buys the space: billboards, airtime, pages, placements.'],['Performance / Programmatic','Runs paid digital and social ads: bids, targeting, daily optimisation.'],['Social / Community Manager','Runs brand accounts, replies to people, spots trends worth jumping on.'],['Analytics / Insights','Measures what worked: reach, frequency, CPM, clicks, sales lift.']];
+const roleHtml=a=>a.map(r=>`<div class="role"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('');
+$('creativeRoles').innerHTML=roleHtml(creative);$('mediaRoles').innerHTML=roleHtml(media);
+const flow=['Client problem','Brand manager writes the brief','Account team brings it in','Strategists research and crack it','Strategic landing','Creative team concepts','Reviews with the CD','Client presentation','Feedback rounds','Production','Media plans and buys','It runs','Results'];
+$('flow').innerHTML=flow.map(f=>`<li>${esc(f)}</li>`).join('');
+
+/* TECHNIQUES: [title, note, search, y=video|i=image, channel] */
+const T=[
+{n:'Exaggerate the benefit',f:'Ideas',s:'Nelken · Sullivan',w:'Take something true about the product and blow it up until it can’t be literal. Grounded in truth, obviously impossible.',t:'Write the benefit as a fact. Now ask: what’s the most ridiculous thing that could happen because of it?',x:[
+['Snickers, "You’re Not You When You’re Hungry"','BBDO, 2010. Hunger literally turns you into someone else.','Snickers You’re not you when you’re hungry Betty White','y','Film'],
+['Volvo Trucks, "The Epic Split"','Forsman & Bodenfors, 2013. Van Damme splits between two reversing trucks.','Volvo Trucks Epic Split','y','Film'],
+['Old Spice, "The Man Your Man Could Smell Like"','Wieden+Kennedy, 2010. One man, impossible transitions.','Old Spice The Man Your Man Could Smell Like','y','Film'],
+['Red Bull, "Red Bull gives you wings"','Long-running cartoons where the drink literally gives wings.','Red Bull gives you wings cartoon ad','y','Film'],
+['Snickers "Hungry" print and posters','The same idea carried into print and outdoor.','Snickers you’re not you when you’re hungry print ad','i','Print']]},
+{n:'Embrace your dirt',f:'Ideas',s:'Nelken',w:'Say the bad thing about your brand before anyone else can. It makes you human and steals your critics’ thunder.',t:'List every complaint people have about the product. Pick the worst one and make it the headline.',x:[
+['Volkswagen, "Lemon."','DDB, 1960. Calls its own car a lemon, then explains the strict inspections.','Volkswagen Lemon ad DDB 1960','i','Print'],
+['KFC, "FCK"','Mother London, 2018. An apology for running out of chicken.','KFC FCK apology ad','i','Print'],
+['Buckley’s, "It tastes awful. And it works."','A Canadian cough syrup that made its terrible taste the selling point.','Buckley’s It tastes awful and it works ad','i','OOH'],
+['Skoda, "It’s a Skoda. Honest."','Fallon London. Faced the brand’s bad reputation with humour.','Skoda It’s a Skoda honest advert','y','Film'],
+['Marmite, "Love it or hate it"','Owns the fact that loads of people hate it.','Marmite love it or hate it advert','y','Film']]},
+{n:'Be refreshingly honest',f:'Ideas',s:'Nelken',w:'Ads usually show perfect lives. Telling it straight is the pleasantly different move, and it earns trust.',t:'Write the line a brutally honest friend would say about this product. Keep the honesty, polish the craft.',x:[
+['Avis, "We’re No. 2. We try harder."','DDB, 1962. Turned second place into a promise.','Avis We’re number 2 we try harder ad','i','Print'],
+['Patagonia, "Don’t Buy This Jacket"','New York Times, Black Friday 2011. A clothing brand asking you to buy less.','Patagonia Don’t Buy This Jacket ad','i','Print'],
+['Oatly packaging and posters','Chatty, self-aware copy that admits things brands usually hide.','Oatly packaging copy billboard','i','Packaging'],
+['innocent drinks packaging','Small, honest, funny copy on the back of a smoothie bottle.','innocent smoothie packaging copy','i','Packaging'],
+['Ryanair on TikTok','A budget airline that jokes about being a budget airline.','Ryanair TikTok','y','Social']]},
+{n:'Sack the competition',f:'Ideas',s:'Nelken · Sullivan',w:'Find a villain. Big brands pick on equal rivals. Small brands pick a villain that can’t be hurt, like sleep, traffic or Mondays.',t:'If your product had an enemy that isn’t a brand, what would it be? Write the fight.',x:[
+['Apple, "Get a Mac"','TBWA\\Media Arts Lab, 2006 to 2009. One cool character, one stiff.','Apple Get a Mac ads','y','Film'],
+['Burger King, "Whopper Detour"','FCB New York, 2018. A one-cent Whopper, ordered near a McDonald’s.','Burger King Whopper Detour','y','Digital'],
+['Burger King, "Burn That Ad"','David São Paulo, 2019. Burn a rival’s ad in AR, get a free Whopper.','Burger King Burn That Ad','y','Digital'],
+['Pepsi Halloween print','Pepsi dressed up in a Coke cape. Coke fans replied.','Pepsi Halloween Coke cape ad','i','Print'],
+['Samsung, "Ingenius"','2018 spots poking fun at iPhone owners.','Samsung Ingenius ad','y','Film']]},
+{n:'Specificity',f:'Wordcraft',s:'Nelken · Ogilvy · Sugarman',w:'Exact details feel true and human. "Very quiet" is forgettable. A specific sound at a specific speed is not.',t:'Comb your line for vague words (great, fast, many). Replace each with a number, a name or a scene.',x:[
+['Rolls-Royce, "At 60 miles an hour…"','Ogilvy, 1958. The loudest noise is the electric clock.','Rolls-Royce at 60 miles an hour electric clock ad','i','Print'],
+['Apple iPod, "1,000 songs in your pocket"','2001. One number told you everything.','iPod 1000 songs in your pocket','y','Film'],
+['Spotify data billboards','Lines built from real, oddly specific listening habits.','Spotify thanks 2016 it’s been weird billboards','i','OOH'],
+['Schlitz beer by Claude Hopkins','A classic: explaining the exact steps of brewing beat "pure".','Schlitz Claude Hopkins pure beer ad','i','Print'],
+['Dove, "¼ moisturising cream"','A precise claim that became the brand’s signature.','Dove one quarter moisturising cream ad','i','Print']]},
+{n:'Relatable truth',f:'Ideas',s:'Nelken',w:'Say what everyone knows but nobody says. When people recognise themselves, they share it.',t:'Write ten true, slightly embarrassing things your audience does. The best one is your headline.',x:[
+['Snickers "Hungry" spots','Built on a truth: you are not yourself when you’re hungry.','Snickers hungry ads compilation','y','Film'],
+['Spotify, "Wrapped"','Your own listening habits, handed back to you to share.','Spotify Wrapped campaign','i','Social'],
+['Always, "#LikeAGirl"','Leo Burnett, 2014. Exposed a phrase everyone used without thinking.','Always Like A Girl ad','y','Film'],
+['John Lewis Christmas ads','Small family truths about giving and waiting.','John Lewis Christmas advert','y','Film'],
+['Duolingo owl on TikTok','Jokes about guilt-tripping notifications every learner knows.','Duolingo TikTok owl','y','Social']]},
+{n:'Twisted visual, straight line',f:'Visual',s:'Nelken',w:'If the picture is clever, keep the words plain. If the line is clever, keep the picture plain. Two clever things fight.',t:'Look at your layout. Which part is doing the work? Make the other one boring on purpose.',x:[
+['The Economist lightbulb','AMV BBDO. A lightbulb above the logo, no copy needed.','The Economist lightbulb billboard','i','OOH'],
+['Apple iPod silhouettes','TBWA\\Chiat\\Day, 2003. Dancers, white earphones, almost no words.','Apple iPod silhouette ads','i','OOH'],
+['Heinz, "Pass the Heinz"','David, 2017. Ad ideas from the TV show Mad Men, finally run.','Heinz Pass the Heinz Mad Men ads','i','Print'],
+['LEGO, "Imagine"','Simple brick builds whose shadows become rockets and helicopters.','LEGO imagine shadow print ads','i','Print'],
+['KitKat bench','Outdoor benches built to look like a KitKat bar.','KitKat bench outdoor ad','i','OOH']]},
+{n:'Leave a piece missing',f:'Visual',s:'Nelken · Made to Stick',w:'Brains love finishing patterns. Give people just enough to solve it in a second or two, and they reward you with attention.',t:'Strip your ad back until it stops making sense. Then add one thing back.',x:[
+['McDonald’s, "Follow the Arches"','Cossette. Cropped pieces of the arches used as road directions.','McDonald’s Follow the Arches billboards','i','OOH'],
+['Heinz, "Draw Ketchup"','Rethink, 2021. Asked people to draw ketchup. They drew Heinz.','Heinz Draw Ketchup','y','Social'],
+['Coca-Cola bottle silhouette ads','The contour bottle is recognisable from its outline alone.','Coca-Cola contour bottle silhouette ad','i','Print'],
+['Nike swoosh-only billboards','No name, no line. You fill it in.','Nike swoosh only billboard','i','OOH'],
+['The Economist red posters','Clever lines that make you work for a second, then reward you.','The Economist red poster ads','i','OOH']]},
+{n:'The misdirect',f:'Wordcraft',s:'Nelken',w:'Lead the reader one way, then flip the meaning at the very end. A pickpocket’s trick, done with words.',t:'Decide how the reader should feel at the end. Start the line with the opposite tone.',x:[
+['The Economist, "I never read The Economist."','AMV. The sign-off: "Management trainee. Aged 42."','I never read The Economist management trainee aged 42','i','Print'],
+['John Lewis, "The Long Wait"','adam&eve, 2011. The boy isn’t waiting for the reason you think.','John Lewis The Long Wait advert','y','Film'],
+['Volkswagen, "The Force"','Deutsch, 2011. A mini Darth Vader, and a dad with a remote.','Volkswagen The Force mini Darth Vader','y','Film'],
+['Guinness, "Basketball"','BBDO, 2013. A wheelchair game with a reveal at the end.','Guinness basketball wheelchair ad','y','Film'],
+['IKEA, "Pee on this ad"','Åkestam Holst, 2018. A magazine ad that worked as a pregnancy test.','IKEA pee on this ad pregnancy','y','Print']]},
+{n:'Rule of three and list-and-twist',f:'Wordcraft',s:'Nelken · classic rhetoric',w:'Three feels complete. Two expected items set a rhythm; make the third one break it and you have a list-and-twist.',t:'Write three honest features. Swap the third for something human, funny or local.',x:[
+['Mastercard, "Priceless"','McCann, 1997 on. A list of prices, then the one thing that has none.','Mastercard Priceless ad','y','Film'],
+['Rice Krispies, "Snap! Crackle! Pop!"','Three sounds that became the brand.','Rice Krispies Snap Crackle Pop ad','y','Film'],
+['Mars, "Work, rest and play"','"A Mars a day helps you work, rest and play."','Mars a day helps you work rest and play advert','y','Film'],
+['UK government, "Stay Home, Protect the NHS, Save Lives"','2020. Three instructions everyone remembered.','Stay Home Protect the NHS Save Lives poster','i','OOH'],
+['Mastercard "Priceless" print','The same list structure, working on a page.','Mastercard priceless print ad','i','Print']]},
+{n:'Save the punch for the end',f:'Wordcraft',s:'Nelken',w:'The surprise goes in the last word, never the middle. It’s how jokes work, and how lines get remembered.',t:'Read each line and ask: can the payoff move later? Rearrange until it’s the final word.',x:[
+['Nike, "Just Do It."','Wieden+Kennedy, 1988. Three words, the weight at the end.','Nike Just Do It 1988 ad','y','Film'],
+['Old Spice, "I’m on a horse."','The final line of a spot that never stops topping itself.','Old Spice I’m on a horse','y','Film'],
+['Mastercard, "…Priceless."','Every spot holds back the key word until last.','Mastercard Priceless ad','y','Film'],
+['Avis, "We try harder."','The promise lands after the confession.','Avis We try harder ad','i','Print'],
+['The Economist posters','Many end on the twist word.','The Economist poster ads funny','i','OOH']]},
+{n:'Alliteration',f:'Wordcraft',s:'Classic rhetoric',w:'Repeat the first sound in a run of words. It makes lines musical, quick to say and hard to forget. Don’t force it.',t:'List words for your benefit that start with the same letter. Pick three that still make sense together.',x:[
+['Heinz, "Beanz Meanz Heinz"','Young & Rubicam, 1967. Sound and spelling doing the work.','Beanz Meanz Heinz advert','y','Film'],
+['Jaguar, "Don’t dream it. Drive it."','Two Ds that tell you to stop wishing.','Jaguar don’t dream it drive it ad','i','Print'],
+['Intel, "Intel Inside"','A two-word line repeated on billions of devices.','Intel Inside ad','y','Film'],
+['United Airlines, "Fly the friendly skies"','Soft F sounds for a calm promise.','United fly the friendly skies ad','y','Film'],
+['Coca-Cola brand name','Proof that a name can alliterate too.','Coca-Cola vintage print ad','i','Packaging']]},
+{n:'Rhyme',f:'Wordcraft',s:'Classic rhetoric',w:'Rhyme makes lines feel true and easy to recall. It works best when short, and it’s gold for radio and jingles.',t:'Write your benefit in four words, then find a rhyme that keeps the meaning.',x:[
+['Pringles, "Once you pop, you can’t stop"','The rhyme doubles as the promise.','Pringles once you pop you can’t stop ad','y','Film'],
+['Maybelline, "Maybe she’s born with it"','"…maybe it’s Maybelline." Rhyme and repetition.','Maybelline maybe she’s born with it ad','y','Film'],
+['Timex, "Takes a licking and keeps on ticking"','Classic torture-test ads with a rhyming promise.','Timex takes a licking keeps on ticking','y','Film'],
+['Heinz, "Beanz Meanz Heinz"','Rhyme plus playful spelling.','Beanz Meanz Heinz print','i','Print'],
+['Mars, "work, rest and play"','"A Mars a day" rhymes with "play".','Mars a day advert','y','Radio']]},
+{n:'Repetition',f:'Wordcraft',s:'Classic rhetoric',w:'Repeat a word or phrase on purpose. It builds rhythm, emphasis and memory. Ads use it the way songs use a chorus.',t:'Find your key word. Use it three times in a short line, then break the pattern.',x:[
+['KitKat, "Have a break, have a KitKat"','JWT, 1957. One of the longest-running lines in advertising.','Have a break have a KitKat advert','y','Film'],
+['Budweiser, "Whassup?!"','DDB Chicago, 1999. One word, repeated into a cultural moment.','Budweiser Whassup ad','y','Film'],
+['Energizer Bunny','"Keeps going and going and going."','Energizer Bunny keeps going and going','y','Film'],
+['McDonald’s, "I’m lovin’ it" jingle','The same five-note sting in every ad.','McDonald’s I’m lovin’ it jingle','y','Radio'],
+['KitKat "Have a break" print','The line carried across posters for decades.','KitKat have a break print ad','i','Print']]},
+{n:'Parallelism',f:'Wordcraft',s:'Classic rhetoric',w:'Build two or more parts with the same grammatical shape. It sounds confident, balanced and easy to follow.',t:'Write your line as "We do X. You get Y." Then try three matching beats.',x:[
+['Apple, "Here’s to the crazy ones"','TBWA\\Chiat\\Day, 1997. "The misfits. The rebels. The troublemakers."','Apple Here’s to the crazy ones','y','Film'],
+['Mastercard','"There are some things money can’t buy. For everything else, there’s Mastercard."','Mastercard some things money can’t buy','y','Film'],
+['Guinness, "Surfer"','AMV BBDO, 1999. "Tick follows tock follows tick."','Guinness Surfer advert','y','Film'],
+['Nike, "Dream Crazy"','Wieden+Kennedy, 2018. Line after line in the same shape.','Nike Dream Crazy ad','y','Film'],
+['Nike "Dream Crazy" poster','"Believe in something. Even if it means sacrificing everything."','Nike Dream Crazy billboard','i','OOH']]},
+{n:'Antithesis: play with opposites',f:'Wordcraft',s:'Classic rhetoric',w:'Put two opposite ideas side by side in a balanced line. The contrast makes the point sharper than either half alone.',t:'Write what your product is. Now write what it isn’t. Join them in one balanced line.',x:[
+['M&M’s, "Melts in your mouth, not in your hand"','Ted Bates, 1954. Mouth against hand.','M&M’s melts in your mouth not in your hand ad','y','Film'],
+['Marmite, "Love it or hate it"','The opposite camps are the campaign.','Marmite love it or hate it','i','OOH'],
+['Volkswagen, "Think small."','DDB, 1959. Small, in a world that worshipped big.','Volkswagen Think Small ad','i','Print'],
+['The Economist','"It’s lonely at the top, but at least there’s something to read."','The Economist lonely at the top ad','i','OOH'],
+['Mastercard, "Priceless"','Things with prices against the one that has none.','Mastercard Priceless','y','Film']]},
+{n:'Double meaning and wordplay',f:'Wordcraft',s:'Sullivan · Nelken',w:'One word or phrase carries two meanings, both true. Good wordplay rewards a second look. Bad puns just make people groan.',t:'List every word connected to your product. Look for ones with a second life in everyday speech.',x:[
+['Volkswagen, "Lemon."','"Lemon" means a dud car, and this one was rejected.','Volkswagen Lemon ad','i','Print'],
+['Wonderbra, "Hello Boys"','TBWA, 1994. A two-word line that stopped traffic.','Wonderbra Hello Boys billboard','i','OOH'],
+['KitKat, "Have a break"','Break the bar, take a break.','KitKat have a break advert','y','Film'],
+['KFC, "FCK"','The letters, rearranged, say what everyone was thinking.','KFC FCK ad','i','Print'],
+['The Economist, "Great minds like a think"','A twisted saying with a sharper meaning.','The Economist great minds like a think','i','OOH']]},
+{n:'Twist a popular phrase',f:'Wordcraft',s:'Nelken',w:'Bend a saying, quote or idiom. Fast and effective, but it can feel cheap if you lean on it. Don’t fill a portfolio with it.',t:'List ten phrases from the product’s world. Change one word in each.',x:[
+['Apple, "Think different."','TBWA\\Chiat\\Day, 1997. A twist on IBM’s motto, "Think".','Apple Think Different campaign','i','Print'],
+['Volkswagen, "Think small."','A reversal of "think big".','Volkswagen Think Small','i','Print'],
+['Absolut Vodka, "Absolut ___"','TBWA. Decades of two-word puns on the bottle.','Absolut vodka print ads','i','Print'],
+['Guinness, "Good things come to those who wait"','AMV BBDO. An old saying, owned by a slow-pouring pint.','Guinness good things come to those who wait','y','Film'],
+['Nando’s South Africa','Famous for cheeky topical ads that bend headlines and sayings.','Nando’s South Africa funny ads','i','Print']]},
+{n:'Manipulate letters and words',f:'Wordcraft',s:'Nelken',w:'Slooow things down. Speedthingsup. Break. It. Up. Misspell on purpose. The form becomes the message.',t:'Ask what the product does (stretches, speeds, stops) and make the type do it.',x:[
+['Chick-fil-A, "Eat Mor Chikin"','The Richards Group, 1995. Cows who can’t spell.','Chick-fil-A Eat Mor Chikin billboard','i','OOH'],
+['Heinz, "Beanz Meanz Heinz"','Playful spelling that stuck for decades.','Beanz Meanz Heinz','i','Print'],
+['KFC, "FCK"','Three letters rearranged on a bucket.','KFC FCK','i','Print'],
+['McDonald’s, "i’m lovin’ it"','Lower case and dropped letters make it sound spoken.','McDonald’s i’m lovin it campaign','i','OOH'],
+['Coca-Cola, "Share a Coke"','Ogilvy Sydney, 2011. Names replaced the logo. It has run in Nigeria too.','Share a Coke campaign','i','Packaging']]},
+{n:'Personification',f:'Ideas',s:'Nelken · Genchin',w:'Give a product human feelings and attitude. A bitter food can be bitter about life. It becomes more relatable, more likeable.',t:'List the product’s traits. Which one sounds like a personality? Write that character’s worst day.',x:[
+['M&M’s spokescandies','BBDO. Each colour has its own personality.','M&M’s characters ads','y','Film'],
+['Comparethemarket, "Compare the Meerkat"','VCCP, 2009. A meerkat annoyed by a name mix-up.','Compare the Meerkat advert','y','Film'],
+['Apple, "Get a Mac"','Two computers played by two people.','Apple Get a Mac','y','Film'],
+['Duolingo owl','A mascot with feelings, mostly disappointment.','Duolingo owl TikTok','y','Social'],
+['HiBob ads by Shlomo Genchin','Legacy HR software cast as a boring ex.','HiBob ad Shlomo Genchin','i','Social']]},
+{n:'180-degree thinking',f:'Ideas',s:'Nelken · Sullivan',w:'Find the category’s conventional wisdom and go the opposite way. At worst it’s different. At best it’s brilliant.',t:'Write what every competitor says. Now write the exact opposite and look for the truth in it.',x:[
+['Burger King, "Moldy Whopper"','INGO, David and Publicis, 2020. A burger rotting, on purpose.','Burger King Moldy Whopper','i','Print'],
+['Patagonia, "Don’t Buy This Jacket"','Sell by telling people not to buy.','Patagonia Don’t Buy This Jacket','i','Print'],
+['Dove, "Real Beauty"','Ogilvy. Real women instead of models.','Dove Real Beauty campaign','y','Film'],
+['Liquid Death','Canned water marketed like heavy-metal beer.','Liquid Death ads','y','Social'],
+['Burger King, "Order from McDonald’s"','Mother London, 2020. Told people to support rivals during lockdown.','Burger King order from McDonald’s','i','Social']]},
+{n:'Juxtaposition',f:'Visual',s:'Sullivan · Made to Stick',w:'Put two things side by side so the contrast tells the story. Before and after, us and them, expected and real.',t:'Draw a square split in two. Put the problem on the left and the product world on the right.',x:[
+['Heineken, "Walk-in Fridge"','Women scream at a closet, men scream at a fridge full of beer.','Heineken walk in fridge advert','y','Film'],
+['Dove, "Real Beauty Sketches"','Ogilvy Brazil, 2013. Two portraits of the same woman.','Dove Real Beauty Sketches','y','Film'],
+['Apple, "1984"','Chiat\\Day. Grey crowds against one runner in colour.','Apple 1984 ad','y','Film'],
+['Apple, "Get a Mac"','Two characters standing side by side.','Get a Mac ads','y','Film'],
+['Pepsi Halloween','Pepsi in a Coke cape. Two brands in one picture.','Pepsi Halloween Coke cape','i','Print']]},
+{n:'Rhetorical question',f:'Wordcraft',s:'Nelken · Suzanne Pope',w:'The best question headlines either need no answer or get answered straight away. Never ask one the reader can say "no" to.',t:'Rewrite your best three headlines as questions. Keep any that make the reader nod.',x:[
+['"Got Milk?"','Goodby, Silverstein & Partners, 1993. Two words, endless executions.','Got Milk ad','i','Print'],
+['Wendy’s, "Where’s the beef?"','1984. A question that became a catchphrase.','Wendy’s Where’s the beef ad','y','Film'],
+['Capital One, "What’s in your wallet?"','A question that ends every spot.','Capital One what’s in your wallet','y','Film'],
+['Verizon, "Can you hear me now?"','A question everyone asks on a bad line.','Verizon can you hear me now','y','Film'],
+['Gatorade, "Is it in you?"','A challenge dressed as a question.','Gatorade is it in you ad','y','Film']]},
+{n:'Not "what?" but "where?"',f:'Ideas',s:'Nelken · Sullivan',w:'Think about where the message appears. The perfect, ironic or surprising placement can do half the writing.',t:'List ten places your audience will be this week. Write a line that only makes sense in each spot.',x:[
+['British Airways, "Look Up"','OgilvyOne London, 2013. A billboard child points at the real plane overhead.','British Airways Look Up billboard','y','OOH'],
+['IKEA, "Pee on this ad"','A print ad that only works in your hands.','IKEA pee on this ad','i','Print'],
+['The Economist lightbulb','A bulb that lit up when people walked under it.','The Economist lightbulb billboard','i','OOH'],
+['State Street, "Fearless Girl"','McCann New York, 2017. A statue facing Wall Street’s bull.','Fearless Girl statue','i','Experiential'],
+['Burger King, "Burn That Ad"','Turned rivals’ ads into the placement.','Burger King Burn That Ad','y','Digital']]},
+{n:'Current events',f:'Ideas',s:'Nelken',w:'React to what’s happening right now. You must move fast, and the hard part is a client brave enough to approve it quickly.',t:'Scan today’s headlines. Which one connects to your brand in under ten words?',x:[
+['Oreo, "You can still dunk in the dark"','360i, 2013. Tweeted during the Super Bowl blackout.','Oreo you can still dunk in the dark','i','Social'],
+['Spotify, "Thanks 2016, it’s been weird"','Year-end billboards from real listening data.','Spotify thanks 2016 billboards','i','OOH'],
+['Nando’s South Africa','Known for responding to the news within days.','Nando’s South Africa topical ads','i','Print'],
+['KFC, "FCK"','A crisis turned into one of the best apologies in advertising.','KFC FCK','i','Print'],
+['Burger King, "Order from McDonald’s"','A lockdown message that read the room.','Burger King order from McDonald’s 2020','i','Social']]},
+{n:'Simple: one message',f:'Story',s:'Made to Stick · Hertz · Sullivan',w:'Find the core and cut the rest. An ad that says three things says nothing. If people remember only one thing, what is it?',t:'Write your ad. Now delete everything except the one thing you’d die on.',x:[
+['Volkswagen Beetle, "Think small."','DDB, 1959. A tiny car in a sea of white space.','Volkswagen Think Small ad','i','Print'],
+['Nike, "Just Do It."','One attitude, decades of work.','Nike Just Do It','y','Film'],
+['FedEx, "When it absolutely, positively has to be there overnight"','Ally & Gargano. One promise.','FedEx absolutely positively overnight ad','y','Film'],
+['"Got Milk?"','A single idea: you only miss it when it’s gone.','Got Milk commercial','y','Film'],
+['Apple iPod silhouettes','One product, one feeling.','iPod silhouette ad','y','Film']]},
+{n:'Tell a story',f:'Story',s:'Made to Stick · Sullivan · Brunson',w:'Stories are simulations: people feel them. Conflict is the engine. Why is the bad guy always more interesting? Something is at stake.',t:'Write the ad in three sentences: someone wants something, something gets in the way, the brand helps.',x:[
+['John Lewis, "The Long Wait"','adam&eve, 2011. A boy who can’t wait for Christmas.','John Lewis The Long Wait','y','Film'],
+['Google, "Parisian Love"','2010. A love story told only through search queries.','Google Parisian Love ad','y','Film'],
+['Guinness, "Basketball"','A story about friendship, not beer.','Guinness basketball ad','y','Film'],
+['Dove, "Real Beauty Sketches"','A real experiment told as a story.','Dove Real Beauty Sketches','y','Film'],
+['Subway and Jared','A Made to Stick case: one true story beat a nutrition chart.','Subway Jared ads','y','Film']]},
+{n:'The unexpected',f:'Story',s:'Made to Stick',w:'Break a pattern to get attention, then hold it with curiosity. Surprise has to make sense afterwards, not just shock.',t:'What does the audience expect an ad in this category to look like? Show something nobody would predict.',x:[
+['Cadbury, "Gorilla"','Fallon London, 2007. A gorilla drums to Phil Collins.','Cadbury Gorilla advert','y','Film'],
+['Metro Trains, "Dumb Ways to Die"','McCann Melbourne, 2012. A cute song about rail safety.','Dumb Ways to Die','y','Film'],
+['TNT, "A Dramatic Surprise on a Quiet Square"','Duval Guillaume, 2012. Press a red button, drama erupts.','TNT dramatic surprise quiet square','y','Experiential'],
+['Volvo Trucks, "The Epic Split"','A truck ad nobody expected to share.','Volvo Trucks Epic Split','y','Film'],
+['Old Spice response videos','Nearly 200 personal video replies in days.','Old Spice response videos','y','Social']]}
+];
+const fams=[['Ideas','Ideas'],['Wordcraft','Wordcraft'],['Visual','Visual tricks'],['Story','Story']];
+const chans=['All channels','Print','OOH','Film','Social','Radio','Digital','Experiential','Packaging'];
+let chan='All channels';
+$('chanSel').innerHTML=chans.map(c=>`<option>${c}</option>`).join('');
+$('chanSel').addEventListener('change',e=>{chan=e.target.value;drawTech();});
+const link=(q,k)=>k==='y'?yt(q):img(q);
+const exLi=x=>`<li>${x[4]?`<span class="ch-tag">${esc(x[4])}</span>`:''}<strong>${esc(x[0])}</strong><br>${esc(x[1])} <a class="see" href="${link(x[2],x[3])}" target="_blank" rel="noopener">See it ↗</a></li>`;
+let q='';
+const hay=t=>[t.n,t.f,t.s,t.w,t.t,...t.x.flatMap(x=>[x[0],x[1],x[4]])].join(' ').toLowerCase().replace(/[’']/g,'');
+const row=t=>{const xs=chan==='All channels'?t.x:[...t.x].sort((a,b)=>(b[4]===chan)-(a[4]===chan));return `<details class="tech" name="tech" id="tech-${T.indexOf(t)}"><summary>${esc(t.n)}</summary><div class="in2"><div><p>${esc(t.w)}</p><p class="try"><b>Try this</b>${esc(t.t)}</p><p class="src">From ${esc(t.s)}</p></div><ul class="ex">${xs.map(exLi).join('')}</ul></div></details>`;};
+function drawTech(){
+  const ws=q.toLowerCase().replace(/[’']/g,'').split(/\s+/).filter(Boolean);
+  const list=T.filter(t=>(chan==='All channels'||t.x.some(x=>x[4]===chan))&&ws.every(w=>hay(t).includes(w)));
+  $('techCount').textContent=list.length+(list.length===1?' technique':' techniques')+(chan==='All channels'?'':', '+chan+' ads first');
+  $('techCards').innerHTML=fams.map(([f,n])=>{const l=list.filter(t=>t.f===f);return l.length?`<h3 class="sub">${n}</h3><div>${l.map(row).join('')}</div>`:'';}).join('')||'<p class="sub">Nothing matches that yet. Try another word or channel.</p>';
+}
+$('techSearch').addEventListener('input',e=>{q=e.target.value;drawTech();});
+/* jump from a line or a brief to the card that explains it */
+const ALIAS={'List and twist':'Rule of three and list-and-twist','Rule of three':'Rule of three and list-and-twist','Antithesis':'Antithesis: play with opposites','Not what, but where':'Not "what?" but "where?"','Twist a phrase':'Twist a popular phrase','Refreshingly honest':'Be refreshingly honest','Double meaning':'Double meaning and wordplay'};
+function learn(name){
+  const i=T.findIndex(t=>t.n===(ALIAS[name]||name));
+  if(i<0){location.hash='b2b';return;}
+  chan='All channels';q='';$('techSearch').value='';$('chanSel').value=chan;drawTech();
+  location.hash='techniques';route();
+  const c=$('tech-'+i);c.open=true;c.querySelector('summary').focus({preventScroll:true});c.scrollIntoView();landed=true;
+}
+$('hLearn').addEventListener('click',()=>learn(H[hb].l[hl][0]));
+
+/* EMOTIONS */
+const E=[['Happiness','Make them smile and they’ll like you before they know why.',[['Coca-Cola, "Happiness Machine"','Coca-Cola Happiness Machine'],['John Lewis, "The Long Wait"','John Lewis The Long Wait']]],
+['Surprise','A pattern broken in a way that still makes sense.',[['Cadbury, "Gorilla"','Cadbury Gorilla advert'],['TNT, "Dramatic Surprise"','TNT dramatic surprise quiet square']]],
+['Fear','Show what’s at stake. Dark facts can be told in a warm, catchy way.',[['Metro Trains, "Dumb Ways to Die"','Dumb Ways to Die'],['Volvo safety ads','Volvo safety advert']]],
+['Disgust','Turn stomachs to prove a point people won’t forget.',[['Burger King, "Moldy Whopper"','Burger King Moldy Whopper'],['UK anti-smoking "Fatty Cigarette"','NHS fatty cigarette advert']]],
+['Anger','Name an injustice, then give people something to do about it.',[['Always, "#LikeAGirl"','Always Like A Girl'],['Nike, "Dream Crazy"','Nike Dream Crazy']]],
+['Sadness','Earn the tears honestly, and leave room for hope.',[['Google, "Loretta"','Google Loretta Super Bowl ad'],['Guinness, "Basketball"','Guinness basketball ad']]]];
+$('emoGrid').innerHTML=E.map(e=>`<div class="em"><h3>${e[0]}</h3><p>${esc(e[1])}</p>${e[2].map(a=>`<a href="${yt(a[1])}" target="_blank" rel="noopener">${esc(a[0])} ↗</a>`).join('')}</div>`).join('');
+
+/* CHANNELS */
+const C={
+'Print & OOH':{i:'A billboard gets about as long as a glance from a moving car. Print gets a little longer if you earn it.',r:[['One thing dominates','Sullivan: something has to own the page. A headline or a picture, never both shouting.'],['Seven words or fewer on a billboard','If it can’t be read at speed, it isn’t a billboard.'],['Own something visual','A shape, a colour, a layout people recognise as yours before they read a word.'],['Show, don’t tell','Don’t say what you’re showing, or show what you’re saying.'],['Long copy can win','When people are interested, they read. Sugarman: every line exists to get the next one read.']],x:[['VW, "Lemon"','The classic long-copy print ad.','Volkswagen Lemon ad','i','Print'],['The Economist red posters','Short, smart lines that flatter the reader.','The Economist red poster ads','i','OOH'],['McDonald’s, "Follow the Arches"','Outdoor that works as a road sign.','McDonald’s Follow the Arches','i','OOH'],['KitKat bench','The product shape becomes the medium.','KitKat bench ad','i','OOH'],['Chick-fil-A cows','Misspelt billboards with personality.','Eat Mor Chikin billboard','i','OOH']]},
+'Radio & audio':{i:'From Tony Hertz’s The 7 Secrets of Creative Radio Advertising. Radio is the most personal medium: one voice, one listener, often alone in a car.',r:[['Find a feeling','Lead with emotion. Price-heavy spots cut people off from how they actually decide.'],['Begin with a picture','Radio is visual. Write images the listener builds in their head, with sound as the paintbrush.'],['Think about the person','It’s a conversation with one listener, not a broadcast to millions.'],['One ad, one message','Radio is terrible at lists. Pick the single thing.'],['Stand in a different place','See the product, user or relationship from an angle nobody has tried.'],['Characters, not voices','Nobody talks like a voice-over. Write how a real person speaks to someone they like.'],['Produce with passion','Cast, direct and mix radio with the care you’d give a TV shoot.']],x:[['Tony Hertz’s spot library','The 21 commercials from his book, free to stream: Canon, Hallensteins, Daily Record, Soleil Factory, Dovercourt VW, Chiltern Railways, Transport for London and more.','https://hertzradio.com/qr/','u','Radio'],['Canon EOS, by Dentsu Tokyo','Hertz’s first example: every line voiced like a passing F1 car.','https://hertzradio.com/qr/','u','Radio'],['Scottish Daily Record','A D&AD Yellow Pencil winner in the book. Characters, not voices.','https://hertzradio.com/qr/','u','Radio'],['Bud Light, "Real Men of Genius"','DDB Chicago. Mock-heroic odes to everyday guys.','Bud Light Real Men of Genius radio','y','Radio'],['Cannes Lions Radio & Audio Grand Prix winners','The best radio in the world each year.','Cannes Lions Radio and Audio Grand Prix winner','y','Radio'],['D&AD Radio pencil winners','More award-winning scripts and spots.','D&AD radio advertising pencil winner','y','Radio'],['Nigerian radio at LAIF','The Lagos Advertising and Ideas Festival has a radio category.','LAIF awards radio winner Nigeria','w','Radio'],['Metro Trains, "Dumb Ways to Die"','A song that worked on radio as well as film.','Dumb Ways to Die song','y','Radio']],c:'Tip from Hertz: read your script out loud with your eyes closed. If you can’t see it, the listener can’t either.'},
+'Social':{i:'People don’t come to social for ads. They come for friends, entertainment and culture. Earn your place in the feed.',r:[['Hook in the first two seconds','The thumb is faster than your setup. Lead with the most interesting frame or line.'],['Design for sound off','Lots of video is watched muted. Captions and on-screen text carry the idea.'],['Sound native, not like an ad','Use the platform’s language, formats and humour.'],['Captions add, they don’t repeat','Krawczyk: use words to add context the picture can’t.'],['Plan for replies','The comment section is part of the work. Write the follow-ups.']],x:[['Old Spice response videos','Wieden+Kennedy, 2010. Nearly 200 personal video replies in days.','Old Spice response videos','y','Social'],['Wendy’s on X/Twitter','Roasts and sass that turned a burger chain into a personality.','Wendy’s Twitter roasts','i','Social'],['Duolingo on TikTok','A mascot that lives in the platform’s culture.','Duolingo TikTok owl','y','Social'],['Heinz, "Draw Ketchup"','Rethink, 2021. The audience made the ad.','Heinz Draw Ketchup','y','Social'],['Spotify, "Wrapped"','A yearly ritual people share themselves.','Spotify Wrapped campaign','i','Social']]},
+'Experiential':{i:'The idea happens to people in real life, then the footage travels online. Design for the crowd in front of you and the millions who’ll watch the video.',r:[['Make it participatory','People should do something, not just look at something.'],['Plan the film from day one','Most people will experience it as a video. Know your shots.'],['Pay off the brand','A stunt nobody links to the brand is just a stunt.'],['Test the physics','Weather, crowds, safety and permits will try to kill it. Have a plan B.']],x:[['TNT, "A Dramatic Surprise on a Quiet Square"','Duval Guillaume, 2012.','TNT dramatic surprise quiet square','y','Experiential'],['Coca-Cola, "Happiness Machine"','A campus vending machine that keeps giving.','Coca-Cola Happiness Machine','y','Experiential'],['State Street, "Fearless Girl"','McCann New York, 2017.','Fearless Girl statue','i','Experiential'],['British Airways, "Look Up"','A billboard that reacts to real planes.','British Airways Look Up','y','OOH'],['Burger King, "Whopper Detour"','A stunt that turned rivals’ restaurants into the venue.','Burger King Whopper Detour','y','Digital']]},
+'Film & TV':{i:'Sullivan’s chapter title says it: stop people going to the bathroom. You have 30 seconds of eyes and ears, so make each second earn the next.',r:[['Start late, leave early','Skip the setup. Arrive in the middle of something interesting.'],['One idea per spot','A great film is usually one simple idea, well told.'],['Write for the eye','Describe what we see. Dialogue is the last resort, not the first.'],['Cut it down','Write the 30, then the 15, then the 6-second version for social.']],x:[['Cadbury, "Gorilla"','Fallon London, 2007.','Cadbury Gorilla advert','y','Film'],['John Lewis, "The Long Wait"','adam&eve, 2011.','John Lewis The Long Wait','y','Film'],['Dove, "Real Beauty Sketches"','Ogilvy Brazil, 2013.','Dove Real Beauty Sketches','y','Film'],['Guinness, "Surfer"','AMV BBDO, 1999.','Guinness Surfer advert','y','Film'],['Apple, "1984"','Chiat\\Day.','Apple 1984 ad','y','Film']]}
+};
+const keys=Object.keys(C);let ck=keys[0];
+$('chTabs').innerHTML=keys.map(k=>`<button class="tab" role="tab" aria-selected="${k===ck}" data-k="${esc(k)}">${esc(k)}</button>`).join('');
+$('chTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ck=b.dataset.k;$('chTabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));drawCh();});
+$('chTabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const t=[...$('chTabs').children],n=t[(t.indexOf(document.activeElement)+d+t.length)%t.length];n.focus();n.click();});
+const exLi2=x=>{const h=x[3]==='u'?x[2]:x[3]==='w'?web(x[2]):link(x[2],x[3]);return `<li>${x[4]?`<span class="ch-tag">${esc(x[4])}</span>`:''}<strong>${esc(x[0])}</strong><br>${esc(x[1])} <a class="see" href="${h}" target="_blank" rel="noopener">${x[3]==='u'?'Listen ↗':'See it ↗'}</a></li>`;};
+function drawCh(){const c=C[ck];$('chPanel').innerHTML=`<div class="chpanel"><div><p class="intro">${esc(c.i)}</p><ol class="rules">${c.r.map(r=>`<li><b>${esc(r[0])}</b>${esc(r[1])}</li>`).join('')}</ol>${c.c?`<div class="callout">${esc(c.c)}</div>`:''}</div><div class="chex"><h3>Study these</h3><ul class="ex">${c.x.map(exLi2).join('')}</ul></div></div>`;}
+
+/* EMAIL */
+const SOS=[['Email 1','Set the stage. Welcome them, introduce the character, and promise what’s coming. End on a hook.'],['Email 2','High drama. Start with the backstory at its lowest point. Leave them hanging.'],['Email 3','The epiphany. The moment everything changed, and what was learned.'],['Email 4','Hidden benefits. The good things people don’t expect.'],['Email 5','Urgency and the call to action. Give a reason to act now.']];
+$('sos').innerHTML=SOS.map(s=>`<li><span>${s[0]}</span>${esc(s[1])}</li>`).join('');
+const IN=[['I almost didn’t send this','Curiosity'],['Your jollof is lying to you','Bold claim'],['3 headlines I stole from a 1960s car ad','Number + specific'],['Quick question','Personal'],['You left something in your cart (it misses you)','Personification'],['Last call: closes at midnight','Urgency']];
+$('inbox').innerHTML=IN.map(r=>`<div class="row"><b>${esc(r[0])}</b><em>${esc(r[1])}</em></div>`).join('');
+const MR=[['One email, one job','Each email asks for one thing. Two calls to action halve both.'],['Subject line and preview text are the ad','Most people decide in the inbox. Write them together.'],['Write to one person','Imagine a single reader. Use "you" and short paragraphs.'],['Story beats announcement','"Here’s what happened" gets read. "We’re excited to announce" gets archived.'],['Use the P.S.','Readers often skip to it. Restate the offer or add a twist.'],['If it sounds like writing, rewrite it','The Elmore Leonard line Laura Belgray swears by.']];
+$('mailRules').innerHTML=MR.map(r=>`<li><b>${esc(r[0])}</b>${esc(r[1])}</li>`).join('');
+const MP=[['Russell Brunson','Founder of ClickFunnels. Read DotCom Secrets and Expert Secrets for the Soap Opera Sequence, Seinfeld emails and hook, story, offer.','https://www.russellbrunson.com'],['Ben Settle','Writes a daily email and calls himself an "email supremacist". Study how he sells with stories.','https://bensettle.com'],['Laura Belgray','Founder of Talking Shrimp. Funny, warm emails and great subject-line advice.','https://www.talkingshrimp.com'],['Ann Handley','Her fortnightly newsletter, Total Annarchy, is a masterclass in voice.','https://annhandley.com'],['Chase Dimond','Ecommerce email. Co-founded the agency Structured and hosts the Send It podcast.','https://www.chasedimond.com'],['John Obidi','Nigerian online business coach and founder of Headstart Africa. Teaches experts to package and sell their knowledge online.','https://johnobidi.com'],['Nicki Krawczyk','Her book Copywriting Strategies has clear chapters on emails and email funnels.',''],['Really Good Emails and Milled','Free galleries of real brand emails to study.','https://reallygoodemails.com']];
+$('mailPeople').innerHTML=MP.map(p=>`<div class="person"><b>${p[2]?`<a href="${p[2]}" target="_blank" rel="noopener">${esc(p[0])} ↗</a>`:esc(p[0])}</b><span>${esc(p[1])}</span></div>`).join('');
+
+/* B2B */
+const B=[['A committee buys, not one person','Write for the user, their boss and the finance person who signs off.'],['Logic shortlists, feeling chooses','Buyers still want to look smart and avoid blame. Fear of a bad decision is a real emotion.'],['Steal the customer’s words','Genchin mines reviews and Reddit for the exact phrases people use for their pain.'],['Proof beats claims','Sadgrove’s three questions: why are you the best, why should I believe you, why act now?'],['Dull is the product’s job, not yours','The product can be dull. The ad doesn’t have to be.']];
+$('b2bRules').innerHTML=B.map(r=>`<li><b>${esc(r[0])}</b>${esc(r[1])}</li>`).join('');
+const BX=[['Volvo Trucks, "The Epic Split"','Forsman & Bodenfors, 2013. A truck ad consumers shared by the millions.','Volvo Trucks Epic Split','y','Film'],['Mailchimp, "Did You Mean Mailchimp?"','Droga5, 2017. Turned a mispronounced name into a campaign.','Mailchimp Did You Mean Mailchimp','y','Digital'],['HiBob ads by Shlomo Genchin','The ping-pong and soap-opera examples above.','HiBob ad Shlomo Genchin','i','Social'],['IBM’s classic print ads','Clean, feature-led and confident.','IBM vintage print ads','i','Print'],['Shlomo Genchin on LinkedIn','Free daily lessons with real B2B ads.','Shlomo Genchin LinkedIn B2B ads','i','Social']];
+$('b2bEx').innerHTML=BX.map(exLi).join('');
+
+/* TOOLKIT */
+const P=[['1. Absorb','Read the brief twice. Study the product, the rivals and the people. Ask questions Google can’t predict.'],['2. Make lists','Sullivan’s word and image lists. Nelken’s buckets: one bucket per angle, then fill each with lines.'],['3. Dig shallow holes','Lots of quick ideas before digging deep into one. Get the clichés and puns out early.'],['4. Edit and walk away','Pick the best, then step away. Come back and cut harder.']];
+$('proc').innerHTML=P.map(p=>`<div class="step"><b>${esc(p[0])}</b>${esc(p[1])}</div>`).join('');
+const F=[['AIDA','The classic sales sequence',['Attention: stop them','Interest: give them a reason to stay','Desire: make them want it','Action: tell them exactly what to do']],['PAS','Great for short ads, social and B2B',['Problem: name the pain','Agitate: make it hurt a little more','Solution: the product, as relief']],['Features, advantages, benefits','Krawczyk · Sadgrove',['Feature: what it is','Advantage: what it does','Benefit: what that means for my life','Then Nelken’s question: what’s the benefit of that benefit?']],['SUCCESs','Made to Stick, Chip and Dan Heath',['Simple: find the core','Unexpected: break a pattern','Concrete: things people can picture','Credible: proof they can check','Emotional: make them care','Stories: get them playing it out in their heads']],['The slippery slide','Joseph Sugarman',['The headline gets the first sentence read','The first sentence gets the second read','Short first sentences pull people in','Plant curiosity at the end of paragraphs']],['Hook, story, offer','Russell Brunson',['Hook: stop the scroll','Story: make the point through something that happened','Offer: what you want them to do, and why it’s worth it']]];
+$('frameworks').innerHTML=F.map(f=>`<div class="fw"><h3>${esc(f[0])}</h3><div class="src">${esc(f[1])}</div><ul>${f[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const G=[['Brief','The document that says what the work must do, for whom, and why. The brand manager on the client side writes it.'],['Strategic landing','Where the strategists arrive after their research. The creative team takes it from there.'],['Insight','A human truth that makes people say "that’s so me".'],['Proposition','The single most compelling thing we can say.'],['Concept / idea','The thinking behind an ad that can live across many executions.'],['Campaign','A family of ads built on one idea.'],['Execution','One finished piece of a campaign.'],['Headline / endline / tagline','The main line; the line at the end; the brand’s lasting slogan.'],['KV (key visual)','The main image a campaign is built around.'],['Scamp','A rough sketch of an ad. Ugly is fine.'],['Tissue session','An informal review of early ideas with the CD.'],['ATL / BTL / TTL','Above the line (mass media), below the line (targeted), through the line (both).'],['OOH / DOOH','Out of home: billboards, transit, street. D for digital screens.'],['Adapts','Resizing a finished ad into every format the media plan needs.'],['CTA','Call to action: what you want people to do next.'],['Manifesto','A short piece of writing that captures a brand’s attitude.'],['CPM','Cost per thousand impressions. How media people compare prices.']];
+$('gloss').innerHTML=G.map(g=>`<div><b>${esc(g[0])}:</b> <span>${esc(g[1])}</span></div>`).join('');
+
+/* BRIEF MACHINE */
+const R={
+p:['a savings app for people who "borrow" from their own savings','a pepper soup seasoning cube','a public library','an alarm clock','a ride-hailing app','a sunscreen for dark skin','payroll software for small businesses','a mosquito net','a dating app for introverts','a bank account for teenagers','a power bank','a plant-based suya','a co-working space','a cyber-security tool for banks','a laundry service','an inverter battery','a Lagos food delivery app','a hair growth oil','a malt drink','a data bundle'],
+a:['first-time renters','busy mums','Gen Z students','small business owners','retirees','HR managers','night-shift workers','people who hate the gym','new graduates','CFOs who hate risk','new parents','people who just got their first salary'],
+c:['a billboard on a busy road','a 30-second radio spot','a TikTok','an Instagram carousel','a newspaper print ad','an experiential stunt','a LinkedIn ad','a bus-stop shelter','a 6-second pre-roll','an email subject line and preview','a welcome email','a danfo bus wrap'],
+t:T.map(t=>t.n).concat(['World without your product','Visual analogy']),
+k:['no more than five words','don’t mention the product name until the end','it must work with the sound off','it has to make someone laugh','use a number','tie it to today’s news','write it in the voice of the product','no adjectives allowed','the villain can’t be a competitor','it has to work in Pidgin too','the client hates puns','write it for someone who has never heard of the brand']};
+const LEV=[['Intern',0],['Junior',1],['Senior',2],['Pitch day',2]];
+let lev=1;
+const reelDefs=[['Product','p'],['Talking to','a'],['Channel','c'],['Technique','t'],['Twist','k']];
+const st=reelDefs.map(()=>({v:'',lock:false}));
+$('levels').innerHTML=LEV.map((l,i)=>`<button aria-pressed="${i===lev}" data-i="${i}">${l[0]}</button>`).join('');
+$('reels').innerHTML=reelDefs.map((r,i)=>`<div class="reel" id="reel${i}"><span class="lab">${r[0]}</span><div class="win" id="win${i}"></div><button class="lock" aria-pressed="false" data-i="${i}">Lock</button></div>`).join('');
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+let twist2='';
+function valFor(i){const own=$('ownBrand').value.trim();if(i===0&&own)return own;return pick(R[reelDefs[i][1]]);}
+function applyLevel(){const n=LEV[lev][1];$('reel4').classList.toggle('off',n===0);}
+let spinning=false;
+function spin(){
+  if(spinning)return;spinning=true;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  reelDefs.forEach((r,i)=>{
+    if(st[i].lock){return;}
+    if(i===4&&LEV[lev][1]===0){st[i].v='None. Just write.';$('win4').textContent=st[i].v;return;}
+    const el=$('reel'+i),w=$('win'+i);
+    if(reduce){st[i].v=valFor(i);w.textContent=st[i].v;return;}
+    el.classList.add('spin');
+    const tk=setInterval(()=>{w.textContent=pick(R[r[1]]);},70);
+    setTimeout(()=>{clearInterval(tk);el.classList.remove('spin');st[i].v=valFor(i);if(i===4&&LEV[lev][1]===2){let t2=pick(R.k);while(t2===st[i].v)t2=pick(R.k);st[i].v=st[i].v+' + '+t2;}w.textContent=st[i].v;},500+i*260);
+  });
+  setTimeout(()=>{spinning=false;$('mMsg').textContent=LEV[lev][0]==='Pitch day'?'Pitch day: 10 minutes on the clock. Go.':'';if(LEV[lev][0]==='Pitch day'){setTimer(10);startTimer();}},500+5*260);
+}
+$('spin').addEventListener('click',spin);
+$('reels').addEventListener('click',e=>{const b=e.target.closest('.lock');if(!b)return;const i=+b.dataset.i;st[i].lock=!st[i].lock;b.setAttribute('aria-pressed',st[i].lock);b.textContent=st[i].lock?'Locked':'Lock';});
+$('levels').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lev=+b.dataset.i;press($('levels'),b);applyLevel();});
+$('ownBrand').addEventListener('change',()=>{if(!st[0].lock&&$('ownBrand').value.trim()){st[0].v=$('ownBrand').value.trim();$('win0').textContent=st[0].v;}});
+$('mLearn').addEventListener('click',()=>learn(st[3].v));
+$('copyBrief').addEventListener('click',async()=>{const t=reelDefs.map((r,i)=>r[0]+': '+st[i].v).join('\n')+'\nLevel: '+LEV[lev][0];try{await navigator.clipboard.writeText(t);$('mMsg').textContent='Brief copied.';}catch(err){$('mMsg').textContent='Copy is blocked here. Select the text instead.';}});
+/* start mid-use */
+reelDefs.forEach((r,i)=>{st[i].v=i===4?pick(R.k):pick(R[r[1]]);$('win'+i).textContent=st[i].v;});
+applyLevel();
+
+/* TIMER + COUNTER */
+let total=1200,left=1200,tId=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function setTimer(m){total=left=m*60;$('clock').textContent=fmt(left);$('t10').classList.toggle('on',m===10);$('t20').classList.toggle('on',m===20);}
+function startTimer(){if(tId)return;$('tGo').textContent='Pause';$('tMsg').textContent='';tId=setInterval(()=>{left--;$('clock').textContent=fmt(left);if(left<=0){clearInterval(tId);tId=null;$('tGo').textContent='Start';$('tMsg').textContent='Time. Pick your best two lines.';}},1000);}
+function stopTimer(){clearInterval(tId);tId=null;$('tGo').textContent='Start';}
+$('t10').addEventListener('click',()=>{stopTimer();setTimer(10);});
+$('t20').addEventListener('click',()=>{stopTimer();setTimer(20);});
+$('tGo').addEventListener('click',()=>{tId?stopTimer():startTimer();});
+$('tReset').addEventListener('click',()=>{stopTimer();left=total;$('clock').textContent=fmt(left);$('tMsg').textContent='';});
+let lines=0;
+const lmsg=n=>n>=50?'Fifty. That’s how the pros do it.':n>=20?'Twenty lines. Now you’re working.':n>=10?'Ten in. Keep going, the good ones come late.':'';
+function setLines(n){lines=Math.max(0,n);$('lines').textContent=lines;$('lMsg').textContent=lmsg(lines);}
+$('lPlus').addEventListener('click',()=>setLines(lines+1));
+$('lMinus').addEventListener('click',()=>setLines(lines-1));
+$('lZero').addEventListener('click',()=>setLines(0));
+
+/* REMEMBER practice on this device */
+const KEY='survival-kit-practice';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({v:st.map(x=>x.v),k:st.map(x=>x.lock),lev,lines,own:$('ownBrand').value}));}catch(e){}};
+try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){
+  d.v.forEach((v,i)=>{if(st[i]&&v){st[i].v=String(v);$('win'+i).textContent=st[i].v;}});
+  d.k.forEach((k,i)=>{if(k&&st[i])$('reels').querySelectorAll('.lock')[i].click();});
+  if(LEV[d.lev])$('levels').children[d.lev].click();
+  $('ownBrand').value=d.own||'';setLines(+d.lines||0);
+}}catch(e){}
+addEventListener('pagehide',save);
+$('practice').addEventListener('click',()=>{save();setTimeout(save,2000);});
+$('ownBrand').addEventListener('input',save);
+
+/* WHERE TO LOOK */
+const S=[['Ads of the World','adsoftheworld.com','https://www.adsoftheworld.com','Huge searchable archive of print, outdoor, film and digital work.'],['Campaigns of the World','campaignsoftheworld.com','https://campaignsoftheworld.com','Independent site documenting campaigns from everywhere.'],['Lürzer’s Archive','luerzersarchive.com','https://www.luerzersarchive.com','The classic curated collection of print and outdoor.'],['Ad Age','adage.com','https://adage.com','Industry news, the best ads of the week and the year.'],['Love the Work','lovethework.com','https://www.lovethework.com','Cannes Lions’ archive of award-winning work.'],['Love the Work More','lovetheworkmore.com','https://lovetheworkmore.com','Year-by-year links to great case studies, going back decades.'],['Deck of Brilliance','Search it','__dob','A collection of brilliant creative work and case studies.'],['D&AD','dandad.org','https://www.dandad.org','Pencil winners, plus brilliant free learning for new creatives.'],['The One Club','oneclub.org','https://www.oneclub.org','The One Show winners and programmes for young creatives.'],['The Loeries','loeries.com','https://www.loeries.com','Africa and the Middle East’s top creativity awards.'],['Really Good Emails','reallygoodemails.com','https://reallygoodemails.com','Thousands of real brand emails to study.'],['Milled','milled.com','https://milled.com','Search emails from almost any brand.']];
+const site=s=>`<div class="site"><a href="${s[2]==='__dob'?web('Deck of Brilliance advertising'):s[2]}" target="_blank" rel="noopener">${esc(s[0])} ↗</a><p>${esc(s[3])}</p></div>`;
+$('sites').innerHTML=S.map(site).join('');
+const NG=[['LAIF Awards','Search it','__laif','The Lagos Advertising and Ideas Festival, run by AAAN since 2006. Nigeria’s top creative awards.'],['Pitcher Awards','Search it','__pitch','Pan-African creativity awards and showcase, now with a Cannes presence.'],['Brand Communicator','brandcom.ng','https://brandcom.ng','Nigerian brands and marketing magazine. Ad reviews and campaign news.'],['Marketing Edge','marketingedge.com.ng','https://marketingedge.com.ng','Marketing and advertising publication with a weekly industry show.'],['BrandiQ','brandiq.com.ng','https://brandiq.com.ng','News and analysis on brands and marketing in Nigeria.'],['Brand Spur','brandspurng.com','https://brandspurng.com','Brand news and insight, including award round-ups.'],['Agencies winning at LAIF','Follow them','__agencies','X3M Ideas, Insight Publicis, Noah’s Ark, Leo Burnett Lagos and DDB Lagos. Watch their pages for new work.']];
+const ngUrl={__laif:web('LAIF Lagos Advertising and Ideas Festival awards winners'),__pitch:web('Pitcher Awards Africa winners'),__agencies:web('LAIF awards winning campaigns Nigeria')};
+$('ngSites').innerHTML=NG.map(s=>`<div class="site"><a href="${ngUrl[s[2]]||s[2]}" target="_blank" rel="noopener">${esc(s[0])} ↗</a><p>${esc(s[3])}</p></div>`).join('');
+const K=[['A Self-Help Guide for Copywriters','Dan Nelken, 2021','The headline techniques at the heart of this kit.'],['Hey Whipple, Squeeze This','Luke Sullivan','The book most creatives read first. Concepting, copy, presenting, surviving.'],['The 7 Secrets of Creative Radio Advertising','Tony Hertz, 2013','Everything in the radio tab. The spots are free at hertzradio.com/qr.'],['Made to Stick','Chip Heath and Dan Heath','Why some ideas stick. Where SUCCESs comes from.'],['The Adweek Copywriting Handbook','Joseph Sugarman, 2006','Long copy, the slippery slide and psychological triggers.'],['Copywriting Frameworks, Formulas and Checklists','Kit Sadgrove, 2023','Every framework you’ll be asked about, in one place.'],['Copywriting Strategies','Nicki Krawczyk','Strong on digital: emails, websites, captions and testing.'],['Ogilvy on Advertising in the Digital Age','Miles Young','How Ogilvy’s principles hold up in social, mobile and data.'],['DotCom Secrets and Expert Secrets','Russell Brunson','The Soap Opera Sequence, Seinfeld emails and funnels.'],['Unbore','Shlomo Genchin','B2B ad recipes. His LinkedIn posts are a free daily lesson.']];
+$('books').innerHTML=K.map(k=>`<div class="book"><b>${esc(k[0])}</b><i>${esc(k[1])}</i><p>${esc(k[2])}</p></div>`).join('');
+
+/* MENU and chapters: one on screen at a time, named in the link */
+const chapters=[...document.querySelectorAll('main>section')];
+let landed=false,shown=null;
+const menu=o=>{$('links').hidden=!o;$('menuBtn').setAttribute('aria-expanded',o);$('menuBtn').textContent=o?'Close':'Contents';};
+function route(){
+  const id=location.hash.slice(1),ch=chapters.find(c=>c.id===id),key=ch?id:'';
+  chapters.forEach(c=>c.hidden=c!==ch);$('home').hidden=!!ch;
+  document.querySelector('.nav').classList.toggle('page',!!ch);
+  $('links').querySelectorAll('a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  menu(false);
+  if(landed){landed=false;return;}
+  if(!ch&&(id==='connect'||id==='contents'))$(id).scrollIntoView();
+  else if(shown!==key||id==='top'||ch)scrollTo(0,0);
+  shown=key;
+}
+addEventListener('hashchange',route);
+$('menuBtn').addEventListener('click',()=>menu($('links').hidden));
+$('links').addEventListener('click',e=>{if(e.target.closest('a'))menu(false);});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)route();if(!e.target.closest('.nav'))menu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('links').hidden){menu(false);$('menuBtn').focus();}});
+
+drawLines();showHero(false);drawTech();drawCh();route();
+}
+</script>
+</body>
+</html>
